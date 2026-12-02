@@ -1,0 +1,9 @@
+JAVA SCRIPT
+erro na linha 1: no comando (function buscarPost(id)) e na linha 2 a o id e maiuscula (ID).
+erro na linha 14: a palavra titulo esta no portugues e era pra estar no ingles.
+erro na linha 3 e 11: esta faltando o comando await
+erro na linha 15: o comando era pra ser "catch(error)"
+erro na linha 8: "if(resposta.ok)" era pra estar negando "if(!respposta.ok)"
+
+HTML
+erro no index: sem o comando (script) para linkar no js.
